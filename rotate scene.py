@@ -1,0 +1,10 @@
+from PIL import Image
+img=Image.open("C:/Users/User/OneDrive/Music/Pictures/WhatsApp Image 2026-05-30 at 9.21.15 PM.jpeg")
+img.show()
+print("Imagesize", img.size)
+clockwise=img.rotate(-90,expand=True)
+clockwise.show()
+print("Clockwisesize",clockwise.size)
+anticlockwise=img.rotate(-90,expand=True)
+anticlockwise.show()
+print("anticlockwisesize",anticlockwise.size)
